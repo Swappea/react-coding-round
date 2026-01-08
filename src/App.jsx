@@ -2,7 +2,7 @@ import "./App.css";
 
 import { generateUsers } from "./utils/generate-user-data";
 
-export const USERS_LIST = generateUsers(500);
+const USERS_LIST = generateUsers(500);
 
 function App() {
   return (

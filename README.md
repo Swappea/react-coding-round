@@ -8,7 +8,7 @@
 
 ## Part 2 -
 
-1. Fetch the data from external API.. URL is - TODO
+1. Fetch the data from external API.. URL is - https://mock-data-server-drab.vercel.app/api/users
 
 ## Part 3 - 
 
