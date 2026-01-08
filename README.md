@@ -12,12 +12,5 @@
 
 ## Part 3 - 
 
-1. Expand the search to Email as well -> multi part search, priority ranking
-2. Add Sorting for columns (alphanumeric sorting handling)
-
-## Part 4 - (Theory)
-
-1. Assume this is data is about 10k objects in an array, how would you optimize search, sorting, etc?
-2. indexing, caching, backend discussion for API -> pagination, searching, etc.
-3. React key why do we need it
-4. Accessibility
+1. Expand the search to Email as well
+2. Add Sorting for columns
