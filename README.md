@@ -2,15 +2,16 @@
 
 ## Part 1 -
 
-1. Create a table with given static data
-2. Ability to search the data with name
-3. Expand this to typeahead
+1. Render a table using a provided static dataset: USERS_LIST.
+2. Add a search input that filters the table by Name
+3. Enhance the search considering large dataset
 
 ## Part 2 -
 
-1. Fetch the data from external API.. URL is - https://mock-data-server-drab.vercel.app/api/users
+1. Replace the static source with data fetched from - https://mock-data-server-drab.vercel.app/api/users
+2. Preserve the part 1 behaviour with API provided data
 
 ## Part 3 - 
 
-1. Expand the search to Email as well
-2. Add Sorting for columns
+1. Expand the search to match both Name and Email.
+2. Add sortable columns - Clicking a column header toggles ascending/descending order.
